@@ -8,7 +8,7 @@ Analysis of 9,994 retail orders (2014–2017) to identify revenue drivers, regio
 ![Executive Overview](Screenshots/Executive_overview.png)
 
 ### Detail Analysis
-![Detail Analysis](Screenshots/Detail_analysis.png)
+![Detail Analysis](Screenshots/Detailed_analysis.png)
 
 ### Data Model (Star Schema)
 ![Data Model](Screenshots/Data_model.png)
