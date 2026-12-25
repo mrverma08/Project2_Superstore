@@ -5,13 +5,13 @@ Analysis of 9,994 retail orders (2014–2017) to identify revenue drivers, regio
 
 ## Dashboard Preview
 ### Executive Overview
-![Executive Overview](screenshots/executive_overview.png)
+![Executive Overview](screenshots/Executive_overview.png)
 
 ### Detail Analysis
-![Detail Analysis](screenshots/detail_analysis.png)
+![Detail Analysis](screenshots/Detail_analysis.png)
 
 ### Data Model (Star Schema)
-![Data Model](screenshots/data_model.png)
+![Data Model](screenshots/Data_model.png)
 
 ## Dataset
 Superstore Sales dataset (Kaggle) — 21 columns, cleaned and modeled into a Star Schema in Power Query.
