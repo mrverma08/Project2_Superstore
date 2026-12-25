@@ -1,27 +1,42 @@
-# Superstore Sales Performance Dashboard
+# Superstore Sales Performance Dashboard (Power BI)
 
 ## Business Problem
-Analysis of 9,994 retail orders (2014–2017) to identify revenue drivers, regional performance, and profit leaks across product categories.
+Analysis of 9,994 retail orders (2014–2017) to identify revenue drivers, regional performance, and profit leaks across product categories and sub-categories.
+
+## Dashboard Preview
+### Executive Overview
+![Executive Overview](screenshots/executive_overview.png)
+
+### Detail Analysis
+![Detail Analysis](screenshots/detail_analysis.png)
+
+### Data Model (Star Schema)
+![Data Model](screenshots/data_model.png)
 
 ## Dataset
-Superstore Sales dataset (Kaggle) — 21 columns, single flat table cleaned and modeled into a Star Schema in Power Query.
+Superstore Sales dataset (Kaggle) — 21 columns, cleaned and modeled into a Star Schema in Power Query.
+- **Fact_Sales**: Order-level sales, profit, quantity, discount
+- **Dim_Products**: Product ID, Category, Sub-Category, Product Name
+- **Dim_Customers**: Customer ID, Segment, City, State, Region
+- **Dim_Date**: Calendar table with Year, Quarter, Month, MonthNum
 
 ## Business Questions
-1. How have sales trended year-over-year across months and regions?
-2. Which categories and sub-categories drive the most revenue?
-3. Which products generate high sales but negative or low profit margins?
+1. How do total sales, profit, and profit margin trend by month and year?
+2. Which regions and sub-categories drive the most revenue?
+3. Which high-sales products have negative or low profit margins (profit leaks)?
 
 ## Key Insights
-- **Total Revenue & Margin:** $2.30M in total sales and $286.40K in profit (12.47% overall profit margin) across 5K orders.
-- **Regional Split (Last Year):** West led with 33.53% ($524.4K) of $1.56M sales last year, followed by East (26.17%), Central (22.06%), and South (18.25%).
-- **Top Revenue Sub-Categories:** Phones ($330K), Chairs, and Storage ($223.8K) are the highest-grossing sub-categories.
-- **Profit Leak Alert:** Top revenue product Canon imageCLASS 2200 Copier generated $61.6K at 40.9% margin, while several high-sales products (e.g., Cisco TelePresence at -8.0%, GBC DocuBind at -10.45%, Lexmark MX611 at -27.27%) are losing money and require discount/pricing review.
+- **Total Revenue & Margin:** $2,297,200.86 total sales (rounded to $2.30M on KPI card), $286.40K total profit, 12.47% overall profit margin across ~5K orders.
+- **Last Year Regional Split:** West led with 33.53% ($524.4K), followed by East 26.17% ($409.25K), Central 22.06% ($344.95K), South 18.25% ($285.38K) of $1.56M sales last year.
+- **Top Sub-Categories:** Phones ($330.01K), Storage ($223.84K), and Binders ($203.41K) are the highest-grossing sub-categories.
+- **Profit Leak Alert:** Canon imageCLASS 2200 Copier generated $61,599.82 at 40.91% margin, while high-sales products like Cisco TelePresence (-8.00%), GBC DocuBind (-10.45%), and Lexmark MX611 (-27.27%) are losing money and need pricing/discount review.
 
 ## Tools & Skills
-- Power BI Desktop (Power Query ETL, Star Schema modeling, DAX, Drillthrough, Conditional Formatting)
-- DAX Measures: Total Sales, Total Profit, Profit Margin %, Sales LY (SAMEPERIODLASTYEAR), YoY Growth %
-- Excel / Power Query
+- **Power BI Desktop**: Power Query ETL, Star Schema modeling, DAX, Drillthrough, Conditional Formatting
+- **DAX Measures**: Total Sales, Total Profit, Profit Margin %, Total Orders, Sales LY (`SAMEPERIODLASTYEAR`), YoY Growth %
+- **Excel / Power Query**
 
-## Visuals
-- Page 1: Executive Overview (KPI cards, Monthly Trend, Last-Year Regional Donut, Sub-Category Treemap, Year Slicer)
-- Page 2: Detail Analysis (Product Matrix sorted by Sales with conditional formatting + Sales vs Profit Margin Scatter)
+## Repository Files
+- `Superstore_Sales_Dashboard.pbix` — Power BI dashboard file
+- `README.md` — Project documentation
+- `screenshots/` — Dashboard pages and data model screenshots
